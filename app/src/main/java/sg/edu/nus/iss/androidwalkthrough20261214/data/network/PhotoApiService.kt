@@ -15,5 +15,5 @@ interface PhotoApiService {
 
     @Multipart
     @POST("api/users/{userId}/photos")
-    suspend fun uploadPhotos(@Path("userId") userId : Long, @Part files : List<MultipartBody.Part>)
+    suspend fun uploadPhotos(@Path("userId") userId : Long, @Part files : List<MultipartBody.Part>): List<Photo>
 }
